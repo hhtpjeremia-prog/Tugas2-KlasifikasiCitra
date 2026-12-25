@@ -1,0 +1,34 @@
+{
+  "note": "Frozen snapshot dari evaluasi yang sudah selesai; sel TTA tidak dijalankan ulang agar angka evaluasi konsisten.",
+  "resnet18_final": {
+    "test_accuracy_standard": 94.69,
+    "test_accuracy_tta5": 95.03,
+    "macro_f1_tta5": 95.01,
+    "per_class_accuracy_tta5": {
+      "bus": 96.41,
+      "car": 93.42,
+      "motorcycle": 96.68
+    },
+    "train_accuracy": ">99%",
+    "val_accuracy_best": 94.53
+  },
+  "sequential_baseline": {
+    "test_accuracy_standard": 87.53,
+    "test_accuracy_tta5": 88.08,
+    "macro_f1_tta5": 88.19,
+    "per_class_accuracy_tta5": {
+      "bus": 90.88,
+      "car": 85.29,
+      "motorcycle": 90.56
+    }
+  },
+  "ensemble_baseline_resnet18": {
+    "test_accuracy_standard": 93.12,
+    "macro_f1_standard": 93.11,
+    "per_class_accuracy_standard": {
+      "bus": 94.2,
+      "car": 92.3,
+      "motorcycle": 93.62
+    }
+  }
+}

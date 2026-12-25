@@ -1,0 +1,30 @@
+# Model weights and binary artifacts
+*.keras
+*.tflite
+*.pb
+*.bin
+*.h5
+*.pt
+*.joblib
+*.pkl
+models/saved_model/
+models/tfjs_model/*.bin
+models/tflite/*.tflite
+
+# Local reference data
+refdata/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS metadata
+.DS_Store
+Thumbs.db
